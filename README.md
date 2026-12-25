@@ -1,4 +1,4 @@
-# HR-Attrition-Analyt# HR Employee Attrition Analytics
+# HR Employee Attrition Analytics
 
 Analysis of why employees leave, using the IBM HR Analytics dataset (fictional data, 1,470 employees).
 
